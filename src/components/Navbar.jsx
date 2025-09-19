@@ -1,0 +1,21 @@
+import Link from "next/link";
+
+const Navbar = () => {
+  return (
+    <nav className="fixed w-full border-b bg-slate-50 border-b-zinc-300">
+      <div className="flex py-4 u-main-container">
+        <Link href={"/"} className="mx-2 text-zinc-900">
+          AXORIA
+        </Link>
+        <Link href={"/categories"} className="mx-2 mr-auto text-zinc-900">
+          Categories
+        </Link>
+        <Link href={"/dashboard/create"} className="mx-2 text-zinc-900">
+          Add articles
+        </Link>
+      </div>
+    </nav>
+  );
+};
+
+export default Navbar;
